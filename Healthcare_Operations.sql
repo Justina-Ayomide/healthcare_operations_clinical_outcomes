@@ -54,7 +54,7 @@ FROM healthcare
 GROUP BY Severity
 ORDER BY Total DESC;
 
--- Readmission rate
+-- Readmission Volume
 SELECT Readmission, COUNT(*) AS Total
 FROM healthcare
 GROUP BY Readmission;
